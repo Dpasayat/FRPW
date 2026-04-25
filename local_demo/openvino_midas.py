@@ -43,4 +43,4 @@ class OpenVINOMiDaS:
         depth_map = cv2.normalize(prediction_resized, None, 0, 255, norm_type=cv2.NORM_MINMAX, dtype=cv2.CV_8U)
         depth_colormap = cv2.applyColorMap(depth_map, cv2.COLORMAP_INFERNO)
 
-        return depth_colormap
+        return depth_map,depth_colormap
